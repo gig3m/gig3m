@@ -2,6 +2,10 @@ I'm Kyle. I run [**Volundr**](https://volundr.co), a technology and operations c
 
 I also run a manufacturing company, so I've been the client too. I build my own tools on Linux and in a homelab, and these days I build them with agents.
 
+**Featured**
+
+[**derecho**](https://github.com/gig3m/derecho) ([derecho.dev](https://derecho.dev)) — open-source web analytics that live right beside your site. One ~7.8 MB Rust binary running in ~6 MiB of RAM with embedded SQLite, zero cookies, and no extra VPS, standalone on one box or hub-and-spoke across many. Tracks browser-verified visitors, conversions, and verified AI crawlers, and ships with a built-in 14-tool MCP server so your coding agent can install and operate it without SSH.
+
 **Real work, written up**
 
 Most of what I build for businesses is private, so these are short write-ups of what it was and what changed. All three are for the manufacturing company I run.
