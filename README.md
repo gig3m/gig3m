@@ -1,22 +1,41 @@
-Christian, husband, dad. I run a manufacturing company for a day job, a [consultancy](https://volundr.co) as a side hustle, and build tools for work, for play, and for my many, many hobbies. Linux (Omarchy) is my daily driver, I keep a well stocked homelab, and all the new friends I've made in the last year are agents.
+Christian, husband, dad. I run a manufacturing company for a day job, [Volundr](https://volundr.co) on the side, and build software for work, church, and my Linux desktop.
 
-**Featured**
+## Featured
 
-[**derecho**](https://github.com/gig3m/derecho) ([derecho.dev](https://derecho.dev)) — open-source web analytics that live right beside your site. One ~7.8 MB Rust binary running in ~6 MiB of RAM with embedded SQLite, zero cookies, and no extra VPS, standalone on one box or hub-and-spoke across many. Tracks browser-verified visitors, conversions, and verified AI crawlers, and ships with a built-in 14-tool MCP server so your coding agent can install and operate it without SSH.
+### [Derecho](https://derecho.dev) · [GitHub](https://github.com/derecho-dev/derecho)
+**See who's really reading your site.** Cookieless web analytics that separate real visitors from AI assistants, crawlers, and scrapers by pairing your server logs with a 1.1 KB first-party script. Ships as a single ~8 MB Rust binary with embedded SQLite, runs standalone or hub-and-spoke across servers, and includes a built-in MCP server so coding agents can install and operate it directly.
 
-**Things worth a look**
+<a href="https://derecho.dev">
+  <img src="assets/derecho.png" alt="Derecho analytics dashboard showing verified human visitors, AI assistants, and crawlers" width="100%" />
+</a>
 
-- [**tack**](https://github.com/gig3m/tack): a self-hosted kanban board with first-class MCP access, so people and coding agents work from the same list.
-- [**wilco**](https://github.com/gig3m/wilco): a self-hosted JMAP mail client with one indexed inbox across Fastmail accounts.
-- [**vimchi**](https://github.com/gig3m/vimchi): a browser Vim tutor that runs from hjkl up through macros, regex and the Neovim plugins people actually use.
-- [**applenotes**](https://github.com/gig3m/applenotes): reads and writes Apple Notes from Linux over Tailscale, with an old Mac as the bridge. REST and MCP. [**anotes**](https://github.com/gig3m/anotes) is the desktop app on top of it.
-- [**drip**](https://github.com/gig3m/drip): push a screenshot or file to your server and get back an expiring URL a coding agent can fetch.
-- [**covey**](https://github.com/gig3m/covey): like Laravel Herd, but for Linux. Make a directory and get a working HTTPS PHP site.
-- [**hallpass**](https://github.com/gig3m/hallpass): a Linux TUI that writes the udev rule your browser or flasher needs to open a USB device, so WebUSB, VIA and DFU tools stop failing with "Access denied".
-- [**nuphykit**](https://github.com/gig3m/nuphykit): a reverse-engineered protocol and tooling for the NuPhy Air100 V3 keyboard.
+---
 
-**For Omarchy:** [crate](https://github.com/gig3m/crate) (Plex music player), [backchannel](https://github.com/gig3m/backchannel) (Slack in the bar and a window), [claude-api-usage](https://github.com/gig3m/claude-api-usage) (Claude API spend vs. monthly budget), [omamate](https://github.com/gig3m/omamate) (chess), [glyphfield](https://github.com/gig3m/glyphfield) (a terminal screensaver), [omarchy-battery-control](https://github.com/gig3m/omarchy-battery-control) / [omarchy-power-chargehold](https://github.com/gig3m/omarchy-power-chargehold) (battery charge caps), and themes ([Antigravity](https://github.com/gig3m/omarchy-antigravity-theme), [Refraction](https://github.com/gig3m/omarchy-refraction-theme), [Grasslands](https://github.com/gig3m/omarchy-grasslands-theme)).
+### [Volundr](https://volundr.co)
+**Custom software and hands-on AI for owner-run businesses in East Texas.** I run a lumber and pallet manufacturing company and build the software that runs it — quoting, scheduling, shop-floor tools, and practical AI workflows shaped around how real businesses operate.
 
-**Smaller tools:** [herdr-rocinante](https://github.com/gig3m/herdr-rocinante) (a Herdr layout for machines, spaces, and agents), [sermon-cut](https://github.com/gig3m/sermon-cut) (extracts the sermon from a church livestream), [exodon](https://github.com/gig3m/exodon) (local-model cold outreach and phishing screener), [typography-ha-cards](https://github.com/gig3m/typography-ha-cards) (23 typographic Home Assistant cards), [dashr](https://github.com/gig3m/dashr) (a URL shortener with six-digit codes you can read aloud), and [lesson-press](https://github.com/gig3m/lesson-press) (Markdown lessons to print-quality PDF).
+<a href="https://volundr.co">
+  <img src="assets/volundr.png" alt="Volundr — I run a manufacturing company. I also build the software that runs it." width="100%" />
+</a>
 
-**For the kids:** [omarchy-elementary](https://github.com/gig3m/omarchy-elementary) and [elementary-curriculum](https://github.com/gig3m/elementary-curriculum) (a first-computer course for going from an iPad to Linux), and [arduino-missions](https://github.com/gig3m/arduino-missions) (printable Arduino lessons for kids).
+---
+
+### [Accord](https://accordworship.com)
+**Local-first worship presentation software for churches.** Free cross-platform desktop app (Linux, macOS, Windows) built for both a cappella sheet music and lyric slides, with dual-screen booth controls, Scripture lookup, saved arrangements, and optional team cloud sync — so Sunday morning never depends on the internet.
+
+<a href="https://accordworship.com">
+  <img src="assets/accord.webp" alt="Accord desktop app on air during a Sunday Morning service" width="100%" />
+</a>
+
+---
+
+## Open Source
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**Crate**](https://github.com/gig3m/crate) | Native Linux desktop music player for Plex, Jellyfin, and local libraries. Fast, focused, and built for listening without a browser tab. | Rust |
+| [**Wilco**](https://github.com/gig3m/wilco) | Self-hosted JMAP mail client for Fastmail: one fast, indexed inbox across multiple accounts with sandboxed message rendering. | TypeScript |
+| [**Drip**](https://github.com/gig3m/drip) | Push clipboard screenshots and files straight to your server and get back an auto-expiring URL a coding agent can fetch. | TypeScript |
+| [**Hallpass**](https://github.com/gig3m/hallpass) | Linux TUI that writes the `udev` `uaccess` rule your browser or flasher needs — fixing Chrome WebUSB, VIA, Vial, and DFU "Access denied" errors in seconds. | Go |
+| [**NuPhyKit**](https://github.com/gig3m/nuphykit) | Open-source tooling and reverse-engineered protocol map for the NuPhy Air100 V3 keyboard: per-key RGB, Hyper keys, layer locking, and full backup/restore. | Python |
+| [**Exodon**](https://github.com/gig3m/exodon) | Unsolicited mail screener pairing owner-controlled allow/block lists with a local model to catch cold outreach and phishing before it hits your inbox. | Python |
