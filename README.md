@@ -1,4 +1,4 @@
-Christian, husband, dad. I run a manufacturing company for a day job, [Volundr](https://volundr.co) on the side, and build software for work, church, and my Linux desktop.
+Christian, husband, dad. I run a manufacturing company for a day job, [Volundr](https://volundr.co) on the side, and build software for work, church [mathetes.dev](https://mathetes.dev), and my Linux desktop.
 
 ## Featured
 
